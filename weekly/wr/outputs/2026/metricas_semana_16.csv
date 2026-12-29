@@ -1,0 +1,4 @@
+,n,metrica_principal,rmse,mae,r2,r2_oos,sesgo,sesgo_media_entrenamiento,media_real,pendiente_calibracion,deviance_poisson,d2_oos,referencia_validacion,referencia_prueba,brier_anota,auc_anota
+receptions,130,rmse,1.9113,1.4296,0.4114,0.4114,-0.1101,0.0288,2.6692,1.0036,1.3343,0.4478,1.9315,1.8355,,
+receiving_yards,130,rmse,29.643,21.5723,0.3355,0.3376,0.9185,2.0707,32.2077,0.991,,,29.5002,27.9349,,
+receiving_tds,130,deviance_poisson,0.3727,0.2729,0.163,0.1659,0.0179,0.0242,0.1846,1.2166,0.51,0.2131,0.6128,0.6221,0.1241,0.7877
